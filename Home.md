@@ -1,3 +1,43 @@
+### calculate the distance to the object.
+```
+We can use the following formula:
+
+Distance = (Speed of Sound * Time) / 2
+
+where
+
+Distance is the distance to the object
+Speed of Sound is the speed of sound in the medium
+Time is the time it takes for the sound waves to bounce back
+
+Assuming that the speed of sound in the medium is 340 m/s, we can write a program to calculate the distance to the object as follows:
+
+#include <stdio.h>
+
+int main()
+
+{
+
+  float distance;
+  float speedOfSound;
+  float time;
+
+  speedOfSound = 340.0;
+
+  printf("Enter the time it took for the sound waves to bounce back: ");
+  scanf("%f", &time);
+
+  distance = (speedOfSound * time) / 2.0;
+
+  printf("The distance to the object is %.2f meters.", distance);
+
+  return 0;
+
+}
+```
+
+
+
 ### Analyze  the direction from sonar waves   
 ```
 #include <stdio.h>
