@@ -10,7 +10,8 @@ Distance is the distance to the object
 Speed of Sound is the speed of sound in the medium
 Time is the time it takes for the sound waves to bounce back
 
-Assuming that the speed of sound in the medium is 340 m/s, we can write a program to calculate the distance to the object as follows:
+Assuming that the speed of sound in the medium is 340 m/s, 
+we can write a program to calculate the distance to the object as follows:
 
 #include <stdio.h>
 
